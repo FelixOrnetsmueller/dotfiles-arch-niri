@@ -1,2 +1,7 @@
-# dotfiles-arch-niri
-Personal dot-files for Arch Linux with the niri wayland compositor
+# Personal Dotfiles
+
+These are my configs for different programs I use everyday in my Arch Linux setup.
+
+Included:
+- Niri
+- Neovim
