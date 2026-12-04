@@ -5,3 +5,5 @@ These are my configs for different programs I use everyday in my Arch Linux setu
 Included:
 - Niri
 - Neovim
+- Fish (incl. Zoxide)
+- Alacritty
