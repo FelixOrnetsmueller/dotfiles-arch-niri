@@ -1,0 +1,38 @@
+    abbr lg 'lazygit'
+    abbr gd 'git diff'
+    abbr ga 'git add .'
+    abbr gc 'git commit -am'
+    abbr gl 'git log'
+    abbr gs 'git status'
+    abbr gst 'git stash'
+    abbr gsp 'git stash pop'
+    abbr gp 'git push'
+    abbr gpl 'git pull'
+    abbr gsw 'git switch'
+    abbr gsm 'git switch main'
+    abbr gb 'git branch'
+    abbr gbd 'git branch -d'
+    abbr gco 'git checkout'
+    abbr gsh 'git show'
+
+    abbr sd 'sudo'
+    abbr pc 'pacman'
+    abbr sy ' -Syu'
+
+
+    abbr sdn 'shutdown now'
+    abbr rbt 'reboot'
+    abbr sus 'systemctl suspend'  
+
+    abbr l 'ls'
+    abbr ll 'ls -l'
+    abbr la 'ls -a'
+    abbr lla 'ls -la'
+    
+    abbr ds 'deepseek'
+    abbr deepseek 'ollama run deepseek-r1:8b'
+    abbr dnr 'dotnet run'
+    abbr dnb 'dotnet build'
+    abbr dnt 'dotnet test'
+
+    abbr cconf 'cd .config'
